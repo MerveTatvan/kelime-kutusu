@@ -1,6 +1,6 @@
 /* Kelime Kutusu service worker: keeps every file of the app so it works offline.
    When you change any file, raise VERSION so phones pick up the new copy. */
-const VERSION = 'kelime-kutusu-v1';
+const VERSION = 'kelime-kutusu-v2';
 const ASSETS = [
   "./",
   "index.html",
