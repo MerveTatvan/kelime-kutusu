@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#18233D"/>
+  <rect x="0" y="318" width="512" height="86" fill="#FFE45C" opacity=".9"/>
+  <text x="256" y="372" font-family="Bricolage Grotesque, Segoe UI, Arial, sans-serif" font-size="330" font-weight="800" text-anchor="middle" fill="#F2F4F9">K</text>
+</svg>
