@@ -17,6 +17,9 @@
 - **Seri (🔥 streak)** ve **XP** sistemi, haftalık çalışma grafiği ve günlük hedef halkası.
 - Seviyelere göre (A1 → C2) ilerleme çubukları ve sayılar: öğreniliyor / öğrenildi / yeni.
 
+- **Repeat today's words**: o gün öğrendiğin kelimeleri aynı gün tekrar et. **Mixed repetition**: başladığın kelimelerden 20'lik karışık tekrar.
+- Zaten bildiğin kelimeyi **I know this** ile atlayabilirsin.
+
 ### 🔁 Aralıklı tekrar (Leitner kutuları)
 - Her kelime bir "kutuda" durur. Doğru bildikçe bir üst kutuya geçer ve daha seyrek sorulur: **0 → 1 → 3 → 7 → 14 → 30 gün**.
 - Yanlış bildiğin kelime başa döner ve yakında tekrar karşına çıkar.
@@ -31,22 +34,23 @@
 | **60 seconds** (60 saniye) | Gösterilen tanım doğru mu yanlış mı? Bir dakikada kaç tane bilebilirsin? |
 | **Cards** (Kartlar) | Klasik çevir-kart çalışması; en zayıf kelimelerin önce gelir. |
 
+**Hakkı Hoca YDS** destesinde yalnızca Türkçe anlam sorulur: 30 soruya kadar **Meaning test** ve destedeki bütün kelimeleri soran **Full meaning exam**.
+
 Testleri **kaynağa** ve **seviyeye** göre süzebilirsin.
 
-### 🎓 Sınav pratiği: Erasmus ve YÖKDİL Fen
-- **TNKÜ Erasmus** İngilizce sınavı formatında **75 çoktan seçmeli soru** (11 soru tipi) ve **YÖKDİL Fen** tarzında **41 soru**. Sınavlar arasında tek dokunuşla geçebilirsin.
+### 🎓 Sınav pratiği: YDS ve YÖKDİL Fen
+- **YDS** ve **YÖKDİL Fen** tarzında çoktan seçmeli sorular. Sınavlar arasında tek dokunuşla geçebilirsin.
 - **Mini** ve **tam deneme sınavı** ya da tek bir soru tipine odaklanarak pratik.
 - Her sorunun altında o soru tipi için bir **taktik notu** var.
 - Yanlış yaptığın sorular **My exam mistakes** setinde toplanır, tekrar çözebilirsin.
 - Practice sekmesinden ve Today ekranından ulaşılır.
 
 ### 📚 Kütüphane ve kendi kelime listelerin
-- Uygulama dört hazır listeyle gelir:
-  - **Berlitz English 4** ders kitabının ünitelerinden derlenmiş ~500 kelime/ifade
-  - **TNKÜ Erasmus exam**: TNKÜ Erasmus İngilizce sınavının formatına göre hazırlanmış 219 kelime, 7 bölüm: Study & everyday life, Academic words, Phrasal verbs, Linking words, Exam & reading words, Verbs with prepositions, Dialogue phrases
-  - **YDS akademik kelimeler**: 107 kelime
-  - **YÖKDİL Fen (science)**: fen bilimleri alanında 84 akademik kelime
-- Her kelimede **seviye (A1–C2)**, **Türkçe anlam**, **İngilizce tanım** ve **iki örnek cümle** var.
+- Ekranda gösterilen hazır desteler:
+  - **Hakkı Hoca YDS**: Hakkı Hoca'nın (@hakkihocaofficial) 21 Aralık 2026 tarihli "250 kelime" paylaşımındaki ilk 150 kelime
+  - **ÖSYM** desteleri: Phrasal verbs, Verbs, Adjectives, Nouns, Adverbs
+- Eski listeler (Berlitz English 4, TNKÜ Erasmus exam, YDS akademik kelimeler, YÖKDİL Fen) artık gösterilmez; bu listelerdeki kayıtlı ilerleme silinmez.
+- Her kelimede **Türkçe anlam** ve örnek bir cümle ya da kalıp var. ÖSYM destelerinde **seviye** de yazar.
 - **Kendi listeni ekle:** Kelimeleri basit bir formatta yapıştır (aşağıya bak).
 - **PDF'ten kelime çıkar:** Bir PDF yükle, istediğin sayfa aralığını seç; uygulama kelime listelerini PDF'ten otomatik okur. (PDF tarayıcında işlenir, hiçbir yere gönderilmez.)
 - Kaynakları ayrı ayrı açıp kapatabilir, silebilirsin.
