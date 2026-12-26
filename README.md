@@ -17,7 +17,8 @@
 - **Seri (🔥 streak)** ve **XP** sistemi, haftalık çalışma grafiği ve günlük hedef halkası.
 - Seviyelere göre (A1 → C2) ilerleme çubukları ve sayılar: öğreniliyor / öğrenildi / yeni.
 
-- **Repeat today's words**: o gün öğrendiğin kelimeleri aynı gün tekrar et. **Mixed repetition**: başladığın kelimelerden 20'lik karışık tekrar.
+- **Repeat today's words**: o gün öğrendiğin kelimeleri aynı gün tekrar et. **Mixed repetition**: başladığın kelimelerden 30'luk karışık tekrar.
+- Yeni kelimeler **30'luk turlar** halinde gelir (günlük sayıyı düşürürsen tur da küçülür).
 - Zaten bildiğin kelimeyi **I know this** ile atlayabilirsin.
 
 ### 🔁 Aralıklı tekrar (Leitner kutuları)
@@ -47,7 +48,7 @@ Testleri **kaynağa** ve **seviyeye** göre süzebilirsin.
 
 ### 📚 Kütüphane ve kendi kelime listelerin
 - Ekranda gösterilen hazır desteler:
-  - **Hakkı Hoca YDS**: Hakkı Hoca'nın (@hakkihocaofficial) 21 Aralık 2026 tarihli "250 kelime" paylaşımındaki ilk 150 kelime
+  - **Hakkı Hoca YDS**: Hakkı Hoca'nın (@hakkihocaofficial) 21 Aralık 2026 tarihli "250 kelime" paylaşımı. İlk 150 kelime hemen, kalan 100 kelime 6 Ocak 2027'de kendiliğinden açılır
   - **ÖSYM** desteleri: Phrasal verbs, Verbs, Adjectives, Nouns, Adverbs
 - Eski listeler (Berlitz English 4, TNKÜ Erasmus exam, YDS akademik kelimeler, YÖKDİL Fen) artık gösterilmez; bu listelerdeki kayıtlı ilerleme silinmez.
 - Her kelimede **Türkçe anlam** ve örnek bir cümle ya da kalıp var. ÖSYM destelerinde **seviye** de yazar.
