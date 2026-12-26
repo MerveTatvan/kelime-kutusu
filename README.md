@@ -35,7 +35,7 @@
 | **60 seconds** (60 saniye) | Gösterilen tanım doğru mu yanlış mı? Bir dakikada kaç tane bilebilirsin? |
 | **Cards** (Kartlar) | Klasik çevir-kart çalışması; en zayıf kelimelerin önce gelir. |
 
-**Hakkı Hoca YDS** destesinde yalnızca Türkçe anlam sorulur: 30 soruya kadar **Meaning test** ve destedeki bütün kelimeleri soran **Full meaning exam**.
+**İlk 250 Kelime** kanalında ve PDF'ten eklediğin kanallarda yalnızca Türkçe anlam sorulur: 30 soruya kadar **Meaning test** ve seçtiğin aralıktaki bütün kelimeleri soran **Full meaning exam**.
 
 Testleri **kaynağa** ve **seviyeye** göre süzebilirsin.
 
@@ -48,12 +48,13 @@ Testleri **kaynağa** ve **seviyeye** göre süzebilirsin.
 
 ### 📚 Kütüphane ve kendi kelime listelerin
 - Ekranda gösterilen hazır desteler:
-  - **Hakkı Hoca YDS**: Hakkı Hoca'nın (@hakkihocaofficial) 21 Aralık 2026 tarihli "250 kelime" paylaşımı. İlk 150 kelime hemen, kalan 100 kelime 6 Ocak 2027'de kendiliğinden açılır
+  - **İlk 250 Kelime**: Hakkı Hoca'nın (@hakkihocaofficial) 21 Aralık 2026 tarihli "250 kelime" paylaşımındaki 250 kelimenin tamamı
   - **ÖSYM** desteleri: Phrasal verbs, Verbs, Adjectives, Nouns, Adverbs
 - Eski listeler (Berlitz English 4, TNKÜ Erasmus exam, YDS akademik kelimeler, YÖKDİL Fen) artık gösterilmez; bu listelerdeki kayıtlı ilerleme silinmez.
 - Her kelimede **Türkçe anlam** ve örnek bir cümle ya da kalıp var. ÖSYM destelerinde **seviye** de yazar.
 - **Kendi listeni ekle:** Kelimeleri basit bir formatta yapıştır (aşağıya bak).
-- **PDF'ten kelime çıkar:** Bir PDF yükle, istediğin sayfa aralığını seç; uygulama kelime listelerini PDF'ten otomatik okur. (PDF tarayıcında işlenir, hiçbir yere gönderilmez.)
+- **PDF'ten yeni kanal aç:** Today ekranında **+ Add PDF**'e bas, PDF'i, fotoğrafı ya da ekran görüntüsünü seç, listeyi kontrol et ve **Open the channel**'a bas. Liste üstte kendi düğmesiyle ayrı bir kanal olur. İçinde yalnızca resim olan PDF'ler de okunur; resim okuyucu ilk kullanımda yaklaşık 9 MB indirir. Dosya cihazında işlenir, hiçbir yere gönderilmez.
+- **Alttan artır:** Liste kanallarında alttaki çubuktan ilk kaç kelimeyi çalışacağını seçersin (−15 / +15 ya da menüden "First 60 words", "All 250 words").
 - Kaynakları ayrı ayrı açıp kapatabilir, silebilirsin.
 
 ### 🔊 Diğer
@@ -88,7 +89,7 @@ Adres çubuğunun sağındaki **yükle** simgesine tıkla. Uygulama kendi pencer
 > ⚠️ **iPhone'da önemli:** Ana ekrana eklenen uygulama, Safari'den **ayrı** bir depolama kullanır. Daha önce Safari'de çalıştıysan ilerlemen ana ekrandaki uygulamada görünmez. Taşımak için Safari'de **Library → Back up and move** bölümünden yedeği kopyala, ana ekrandaki uygulamada aynı yere yapıştırıp geri yükle.
 
 ### Güncellemeler
-Yeni bir sürüm yayınlandığında, uygulamayı internetliyken açtığında yeni dosyalar arka planda iner ve **bir sonraki açılışta** devreye girer. İlerlemen korunur.
+Uygulama her açılışta yeni sürüme bakar, varsa indirir ve kendini yeniler. Ders ortasındaysan bitirmeni bekler. İlerlemen korunur.
 
 ---
 
@@ -161,7 +162,7 @@ kelime-kutusu/
 ├── sw.js                  # Service worker: dosyaları cihaza kaydeder, internetsiz çalıştırır
 ├── icons/                 # Uygulama simgeleri (192, 512, maskable, Apple)
 ├── fonts/                 # Yazı tipleri (yerel kopya)
-├── vendor/                # pdf.js (PDF'ten kelime okumak için, yerel kopya)
+├── vendor/                # pdf.js (PDF okumak için) ve vendor/ocr: Tesseract.js (resimden okumak için), yerel kopya
 └── README.md              # Bu dosya
 ```
 
@@ -171,6 +172,7 @@ Hiçbir derleme adımı, paket yöneticisi veya bağımlılık kurulumu yok.
 
 Kullanılan üçüncü taraf dosyalar (repoda yerel kopya olarak):
 - [pdf.js 3.11.174](https://mozilla.github.io/pdf.js/) (Apache 2.0 lisansı, `vendor/pdfjs-LICENSE.txt`)
+- [Tesseract.js 7.0.0](https://github.com/naptha/tesseract.js) ve İngilizce/Türkçe dil dosyaları (Apache 2.0 lisansı, `vendor/ocr/LICENSE.txt`)
 - Yazı tipleri: Bricolage Grotesque, Inter, JetBrains Mono (SIL Open Font License, Google Fonts)
 
 ---
